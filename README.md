@@ -1,8 +1,8 @@
 # Employee Salary Dashboard
 
 A Power BI dashboard comparing salary and experience across 6 employees and 3 departments.
+<img width="901" height="502" alt="employee-salary-dashboard" src="https://github.com/user-attachments/assets/6ce8bebc-156c-436b-8b3e-e060529b8a3d" />
 
-![Dashboard](dashboard.png)
 
 ## Objective
 To compare salaries by employee and department, alongside years of experience.
